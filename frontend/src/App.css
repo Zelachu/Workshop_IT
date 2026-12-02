@@ -1,0 +1,14 @@
+.container{
+    min-height: 100vh;
+    background-image: url("./assets/Background.svg");
+    background-size: cover;
+    background-position: center;
+}
+
+.page{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
