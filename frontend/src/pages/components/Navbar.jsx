@@ -11,8 +11,8 @@ export default function Navbar(){
         <nav className="nav-container">
             <div className="logo-wrapper">
                 <a href="/">
-                    <img src={logoText} href="/"></img>
-                    <img src={logoImage} href="/"></img>
+                    <img src={logoText}></img>
+                    <img src={logoImage}></img>
                 </a>
             </div>
             <div className="nav-wrapper">

@@ -1,0 +1,15 @@
+.socials-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10vh;
+    margin-left: 30%;
+    margin-right: 30%;
+    a{
+        margin-left: 5%;
+        margin-right: 5%;
+        img{
+            height: 8vh;
+        }
+    }
+}

@@ -1,5 +1,6 @@
 import React from 'react'
 import Navbar from './pages/components/Navbar'
+import Footer from './pages/components/Footer'
 import {
   BrowserRouter,
   Routes,
@@ -25,6 +26,7 @@ function App() {
           <Route path="/login" element={<LogInPage />} />
         </Routes>
       </main>
+        <Footer></Footer>
       </div>
     </BrowserRouter>
   );

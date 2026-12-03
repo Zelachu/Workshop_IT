@@ -14,7 +14,6 @@ export default function HomePage(){
             <div className="text-wrapper">
                 <h3>Bine ai venit la platforma de vloguri a departamentului de IT!</h3>
             </div>
-
         </div>
     )
 }
