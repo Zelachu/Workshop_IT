@@ -12,6 +12,9 @@
     height: 15vh;
     margin: 10vh;
     filter: brightness(0) saturate(100%) invert(26%) sepia(31%) saturate(4714%) hue-rotate(219deg) brightness(94%) contrast(102%);
+    img{
+        margin-right: -5%;
+    }
 }
 
 .text-wrapper{
