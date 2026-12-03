@@ -5,6 +5,7 @@ import nameIcon from "../../assets/Person.svg"
 import phoneIcon from "../../assets/phone.svg"
 import mailIcon from "../../assets/mail.svg"
 import passIcon from "../../assets/lock.svg"
+import { Link } from "react-router-dom"
 
 export default function LogInPage(){
     return(
@@ -22,11 +23,11 @@ export default function LogInPage(){
                 </button>
             </div>
             <div className="forgot-wrapper">
-                <a href="/forgot-password">Forgot password</a>
+                <Link to ="/forgot-password">Forgot password</Link>
             </div>
             <div className="no-account-wrapper">
                 <a>No account? Press here to </a>
-                <a href="/signup">sign up</a>
+                <Link to="/signup">sign up</Link>
                 <a>.</a>
             </div>
         </div>

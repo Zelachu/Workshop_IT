@@ -50,6 +50,10 @@ body {
         background-color: #203caf;
     }
 
+    a.active{
+        background-color: #203caf;
+    }
+
     ul{
         padding: 0;
         margin: 0;

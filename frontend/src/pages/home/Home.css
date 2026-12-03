@@ -4,9 +4,18 @@
     display: flex;
     flex-direction:column;
     align-items: center;
-    width: 100%;
+    width:95%;
 }
 
+.blue-logo-filter{
+    display:flex;
+    height: 15vh;
+    margin: 10vh;
+    filter: brightness(0) saturate(100%) invert(26%) sepia(31%) saturate(4714%) hue-rotate(219deg) brightness(94%) contrast(102%);
+    img{
+        margin-right: -5%;
+    }
+}
 .blue-logo-filter{
     display:flex;
     height: 15vh;
