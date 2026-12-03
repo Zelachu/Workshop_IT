@@ -23,6 +23,12 @@ export default function Navbar(){
                     <li>
                         <a href = "/profile">Profile</a>
                     </li>
+                    <li>
+                        <a href = "/login">Login</a>
+                    </li>
+                    <li>
+                        <a href = "/signup">Register</a>
+                    </li>
                 </ul>
             </div>
         </nav>

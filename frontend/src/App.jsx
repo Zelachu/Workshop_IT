@@ -8,6 +8,8 @@ import {
 import { useState } from 'react'
 import './App.css'
 import HomePage from './pages/home/Home'
+import SignUpPage from './pages/sign_up/SignUp'
+import LogInPage from './pages/log_in/LogIn'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,6 +21,8 @@ function App() {
       <main className="page">
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/signup" element={<SignUpPage />} />
+          <Route path="/login" element={<LogInPage />} />
         </Routes>
       </main>
       </div>

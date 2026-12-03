@@ -1,0 +1,25 @@
+.input-wrapper{
+    height: 100%;
+    width: 80%;
+    display:flex;
+    justify-content: space-around;
+    border-bottom: 1px solid white;
+    align-items: center;
+    margin-top: 5%;
+    input{
+        height: 10%;
+        width: 70%;
+        border: none;
+        background: none;
+        color: white;
+        margin-left: -15%;
+        font-size: 100%;
+        line-height: normal;
+        box-sizing: border-box;
+        outline: none;
+    }
+    img{
+        margin-left: -10%;
+        height: 10%;
+    }
+}
