@@ -15,8 +15,7 @@ Task-uri indeplinite: <br/>
     -Login (Fara forgot password)<br/>
     -Authorization (Numai utilizatorii logati pot accesa continutul site-ului)<br/>
     -Profile (Poti accesa propriul profil, sa creezi o postare si sa iti editezi numele)<br/>
-    -Adding new vlog (Poti da titlu, descriere si 2 taguri pe care le-am pus acolo)<br/>
-                -nu are video sau placeholder image<br/>
+    -Adding new vlog (Poti da titlu, descriere si 2 taguri pe care le-am pus acolo) (nu are video sau placeholder image)<br/>
 
 Ce nu am apucat:<br/>
     Videouri(nu poti intra pe ele)<br/>
