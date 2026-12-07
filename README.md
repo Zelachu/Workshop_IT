@@ -1,1 +1,33 @@
 Repo pentru workshop IT
+
+Hello! Acesta este proiectul meu pentru proba IT. Unfortunately un pic incomplet, probabil am lucrat vreo 3-4 seri la el dar aia e ☹️
+
+Pentru a porni:
+.../frontend$ npm run dev
+.../backend$ npm run ServerScript
+
+(Este nevoie de fisierele .env pentru a se conecta la MongoDB)
+
+Task-uri indeplinite:
+    -Homepage
+    -Header si Footer
+    -Register
+    -Login (Fara forgot password)
+    -Authorization (Numai utilizatorii logati pot accesa continutul site-ului)
+    -Profile (Poti accesa propriul profil, sa creezi o postare si sa iti editezi numele)
+    -Adding new vlog (Poti da titlu, descriere si 2 taguri pe care le-am pus acolo)
+                -nu are video sau placeholder image
+
+Ce nu am apucat:
+    Videouri(nu poti intra pe ele)
+    Like-uri
+    Leaderboard (implicit daca nu am facut like-uri)
+    Sortare si cautare dupa tag-uri (insa ele pot fi adaugate la video)
+    Utilizatori admin
+    Sa poti sterge videourile tale
+
+
+Experienta mea:
+Nu am avut pana acum experienta in webdev, maxim sa editez niste html-uri si sa pun cateva chestii pe cPanel odata. Asa ca a fost total nou pentru mine. Complet nou a fost partea de backend, unde am stat cel mai mult sa inteleg. Ca rezultat majoritatea codului este mai neorganizat din motivul crunchului (Aia e).
+
+Momentan backendul consta in crearea unui database pentru conturi. E un endpoint facut pentru pagina de signup unde sunt trimise campurile scrise. Cand te loghezi primesti un token care te lasa sa acesezi paginile. Postatul functioneaza similar, e un database cu fiecare video, cand creezi unul nou adaugi un nou entry cu datele lui. Ele sunt afisate luandu-le pe toate si sortandu-le dupa data la care au fost create, atat pe pagina personala cat si pe pagina de search.
