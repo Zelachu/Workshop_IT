@@ -1,5 +1,8 @@
 .container{
     min-height: 100vh;
+    min-height: 100dvh;
+    display:flex;
+    flex-direction:column;
     background-image: url("./assets/Background.svg");
     background-size: cover;
     background-position: center;

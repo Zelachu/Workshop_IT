@@ -190,6 +190,18 @@ app.get("/api/posts/mine", requireAuth, async (req, res) => {
     }
 })
 
+app.get("/api/posts", requireAuth, async (req, res) => {
+    try{
+        const posts = await Post.find()
+            .sort({createdAt: -1})
+            .populate("author", "name")
+        res.json(posts)
+    } catch(err){
+        consoler.error(err)
+        res.status(500).json({error: "Eroare de server"})
+    }
+})
+
 app.listen(PORT, ()=>{
     console.log("Server running")
 })

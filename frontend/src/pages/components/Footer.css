@@ -2,12 +2,25 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-wrap:wrap;
     gap: 2rem;
     margin-top: 10vh;
     padding-bottom: 2rem;
 
     a img {
-        height: 8vh;
+        height: clamp(32px, 8vh, 64px);
         display: block;
+    }
+}
+
+@media (max-width: 600px){
+    .socials-wrapper{
+        gap: 1.2rem;
+        margin-top: 24px;
+        padding-bottom: 20px;
+    }
+
+    .socials-wrapper a img{
+        height: 40px;
     }
 }

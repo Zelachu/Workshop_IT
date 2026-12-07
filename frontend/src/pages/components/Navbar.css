@@ -86,3 +86,36 @@ body {
 
 }
 
+@media (max-width: 700px){
+    .nav-container{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 12px;
+        padding: 0 12px 8px 12px;
+        border-radius: 0px 0px 18px 18px;
+    }
+
+    .logo-wrapper img{
+        height: 40px;
+    }
+
+    .nav-wrapper{
+        font-size: 16px;
+    }
+
+    .nav-wrapper ul{
+        gap: 6px;
+    }
+
+    .nav-wrapper a{
+        padding: 10px 12px;
+    }
+
+    .nav-wrapper .logout-button{
+        width: auto;
+        height: auto;
+        padding: 10px 12px;
+        font-size: 16px;
+        border-radius: 2vh;
+    }
+}
