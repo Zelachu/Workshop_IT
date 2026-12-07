@@ -5,12 +5,49 @@ import nameIcon from "../../assets/Person.svg"
 import phoneIcon from "../../assets/phone.svg"
 import mailIcon from "../../assets/mail.svg"
 import passIcon from "../../assets/lock.svg"
-import { Link } from "react-router-dom"
+import { useNavigate, Link } from "react-router-dom"
+
+const API_URL = import.meta.env.VITE_API_URL
 
 
 export default function LogInPage(){
+    const navigate = useNavigate();
+
     const [rememberemail, setRememberEmail] = useState();
-    const [rememberphone, setRememberPhone] = useState();
+    const [rememberpass, setRememberPass] = useState();
+
+    const [error, setError] = useState();
+    const [loading, setLoading] = useState(false);
+
+    async function handleLogIn(){
+        setError()
+
+        if(!rememberemail || !rememberpass){
+            return setError("Please enter your email and passworsd")
+        }
+
+        setLoading(true)
+        try{
+            const loginRequest = await fetch(API_URL + "/api/login", {
+                method: "POST",
+                headers: {'content-type': 'application/json'},
+                body: JSON.stringify({email: rememberemail, password: rememberpass})
+            })
+            const data = await loginRequest.json()
+
+            if (!loginRequest.ok){
+                setError(data.error || "Something went wrong")
+            }else{
+                localStorage.setItem("token", data.token)
+                navigate("/")
+            }
+        } catch (err){
+            console.error(err)
+            setError("Could not reach the server")
+        } finally {
+            setLoading(false)
+        }
+    }
 
 
     return(
@@ -20,10 +57,13 @@ export default function LogInPage(){
             </div>
             <div className="inputs-wrapper">
                 <Input text={"E-mail"} image={mailIcon} setThing={setRememberEmail}/>
-                <Input text={"Password"} image={passIcon} setThing={setRememberPhone}/>
+                <Input text={"Password"} image={passIcon} setThing={setRememberPass}/>
             </div>
+
+            {error && <p className="login-error-message">{error}</p>}
+
             <div className="button-wrapper">
-                <button>
+                <button disabled={loading} onClick={handleLogIn}>
                     Log In
                 </button>
             </div>

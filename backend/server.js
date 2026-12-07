@@ -3,6 +3,7 @@ import express from "express"
 import mongoose from "mongoose"
 import cors from "cors"
 import bcrypt from "bcrypt"
+import jwt from "jsonwebtoken"
 
 const app = express();
 const PORT = process.env.PORT
@@ -28,6 +29,33 @@ const userSchema = new mongoose.Schema(
 )
 
 const User = mongoose.model('User', userSchema);
+
+
+
+function requireAuth(req, res, next) {
+  const header = req.headers.authorization || ""
+  const token = header.startsWith("Bearer ") ? header.slice(7) : null
+
+  if (!token) {
+    return res.status(401).json({ error: "Nu esti logat" })
+  }
+
+  try {
+    const payload = jwt.verify(token, process.env.JWT_SECRET)
+    req.userId = payload.id
+    next()
+  } catch {
+    res.status(401).json({ error: "Token invalid sau expirat" })
+  }
+}
+
+app.get("/api/me", requireAuth, async (req, res) => {
+  const user = await User.findById(req.userId).select("-password")
+  if (!user) {
+    return res.status(404).json({ error: "Utilizatorul nu a fost gasit" })
+  }
+  res.json(user)
+})
 
 app.post("/api/signup", async (req, res)=>{
     try{
@@ -56,6 +84,33 @@ app.post("/api/signup", async (req, res)=>{
         }
         console.error(err)
         res.status(500).json({error: "Eroare de server"})
+    }
+})
+
+app.post("/api/login", async (req, res) => {
+    try {
+        const { email, password } = req.body
+
+        if (!email || !password) {
+            return res.status(400).json({ error: "Completati toate campurile" })
+        }
+
+        const user = await User.findOne({ email: email.toLowerCase().trim() })
+        const passwordOk = user && (await bcrypt.compare(password, user.password))
+
+        if (!passwordOk) {
+            return res.status(401).json({ error: "Email sau parola invalida" })
+        }
+
+        const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET, { expiresIn: "7d" })
+
+        res.json({
+            token,
+            user: { id: user._id, name: user.name, email: user.email },
+        })
+    }catch (err) {
+        console.error(err)
+        res.status(500).json({ error: "Eroare de server" })
     }
 })
 
