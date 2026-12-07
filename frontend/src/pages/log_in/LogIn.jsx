@@ -6,12 +6,14 @@ import phoneIcon from "../../assets/phone.svg"
 import mailIcon from "../../assets/mail.svg"
 import passIcon from "../../assets/lock.svg"
 import { useNavigate, Link } from "react-router-dom"
+import { useAuth } from "../../context/AuthContext"
 
 const API_URL = import.meta.env.VITE_API_URL
 
 
 export default function LogInPage(){
     const navigate = useNavigate();
+    const { login } = useAuth();
 
     const [rememberemail, setRememberEmail] = useState();
     const [rememberpass, setRememberPass] = useState();
@@ -38,7 +40,7 @@ export default function LogInPage(){
             if (!loginRequest.ok){
                 setError(data.error || "Something went wrong")
             }else{
-                localStorage.setItem("token", data.token)
+                login(data.token)
                 navigate("/")
             }
         } catch (err){

@@ -57,6 +57,29 @@ app.get("/api/me", requireAuth, async (req, res) => {
   res.json(user)
 })
 
+app.put("/api/me", requireAuth, async (req, res) => {
+    try{
+        const {name} = req.body
+        if(typeof name != "string" || !name.trim()){
+            return res.status(400).json({error: "Numele nu poate fi gol"})
+        }
+        
+        const user = await User.findByIdAndUpdate(
+            req.userId,
+            {name},
+            {new: true, runValidators: true}
+        ).select("-password")
+
+        if(!user){
+            return res.status(404).json({error: "Utilizatorul nu a fost gasit"})
+        }
+        res.json(user)
+    } catch (err){
+        console.error(err)
+        res.status(500).json({error: "Eroare de server"})
+    }
+})
+
 app.post("/api/signup", async (req, res)=>{
     try{
         const {name, phone, email, password} = req.body

@@ -64,5 +64,25 @@ body {
         gap: 1rem;
     }
 
+    .logout-button{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 9vw;
+        height: 8vh;
+        border: none;
+        border-radius: 10px;
+        background-color:#322E33;;
+        color: white;
+        font-family: Montserrat;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 4vh;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        cursor: pointer;
+    }
+
 }
 
