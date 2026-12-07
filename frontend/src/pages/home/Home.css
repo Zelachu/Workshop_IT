@@ -16,15 +16,6 @@
         margin-right: -5%;
     }
 }
-.blue-logo-filter{
-    display:flex;
-    height: 15vh;
-    margin: 10vh;
-    filter: brightness(0) saturate(100%) invert(26%) sepia(31%) saturate(4714%) hue-rotate(219deg) brightness(94%) contrast(102%);
-    img{
-        margin-right: -5%;
-    }
-}
 
 .text-wrapper{
     background-color: #2B4ED6;
@@ -42,4 +33,5 @@
     justify-content: center;
     text-align: center;
     padding: 1rem 2rem;
+    box-shadow: 0px 10px 30px black;
 }

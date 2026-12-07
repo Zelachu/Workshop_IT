@@ -7,15 +7,20 @@ import mailIcon from "../../assets/mail.svg"
 import passIcon from "../../assets/lock.svg"
 import { Link } from "react-router-dom"
 
+
 export default function LogInPage(){
+    const [rememberemail, setRememberEmail] = useState();
+    const [rememberphone, setRememberPhone] = useState();
+
+
     return(
         <div className="signup-container">
             <div className="title-wrapper">
                 <p>Bine ai revenit influencer IT!</p>
             </div>
             <div className="inputs-wrapper">
-                <Input text={"E-mail"} image={mailIcon}/>
-                <Input text={"Password"} image={passIcon}/>
+                <Input text={"E-mail"} image={mailIcon} setThing={setRememberEmail}/>
+                <Input text={"Password"} image={passIcon} setThing={setRememberPhone}/>
             </div>
             <div className="button-wrapper">
                 <button>

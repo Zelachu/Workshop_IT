@@ -1,5 +1,37 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+.signup-error-message{
+    display: flex;
+    color: red;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.signup-success-message{
+    display: flex;
+    color: green;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+}
+
 .signup-container{
     background-color: #2B4ED6;
     border-radius: 25px;

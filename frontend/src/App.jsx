@@ -12,6 +12,7 @@ import HomePage from './pages/home/Home'
 import SignUpPage from './pages/sign_up/SignUp'
 import LogInPage from './pages/log_in/LogIn'
 import ForgotPasswordPage from './pages/forgot_password/ForgotPassword'
+import SearchPage from './pages/search/SearchPage'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -26,6 +27,7 @@ function App() {
           <Route path="/signup" element={<SignUpPage />} />
           <Route path="/login" element={<LogInPage />} />
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+          <Route path="/search" element={<SearchPage />}/>
         </Routes>
       </main>
         <Footer></Footer>
