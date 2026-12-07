@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.profile-container{
+  background-color: #2B4ED6;
+  border-radius: 25px;
+  margin-top: 2%;
+  box-shadow: 0px 10px 30px black;
+  width: 80%;
+}
+
+.profile-wrapper{
+  display:flex;
+  align-items: center;
+  gap: 24px;
+  padding: 2vh;
+  border-bottom: 2px solid white;
+}
+
+.edit-profile-button{
+  margin-left: auto;
+  padding: 0 24px;
+  height: 6vh;
+  border: none;
+  border-radius: 10px;
+  background-color: #322E33;
+  color: white;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 2.5vh;
+  cursor: pointer;
+}
+
+.profile-fields{
+    display: flex;
+    flex-direction:column;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    p{
+      margin:0;
+    }
+}
+
+.profile-email{
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.videos-header{
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 1vw;
+  justify-content: space-between;
+  color: white;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  button{
+    justify-content: center;
+    align-items: center;
+    width: 9vw;
+    height: 8vh;
+    border: none;
+    border-radius: 10px;
+    background-color:#322E33;;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: SemiBold;
+    font-size: 3vh;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    cursor: pointer;
+  }
+}
+
+.avatar {
+  width: 20vh;
+  height: 20vh;
+  border-radius: 50%;
+  object-fit: contain;
+  display:flex;
+  background-color: gray;
+}
+
+.modal-overlay{
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal{
+  background-color: #2B4ED6;
+  border-radius: 25px;
+  box-shadow: 0px 10px 30px black;
+  width: 90%;
+  max-width: 500px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: white;
+  font-family: Montserrat;
+
+  input,
+  textarea{
+    padding: 12px;
+    border-bottom: 2px solid white;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    font-family: Montserrat;
+    font-size: 16px;
+    resize: none;
+    background: none;
+    color: white;
+    outline: none;
+    box-sizing: border-box;
+  }
+
+  button{
+    border: none;
+    border-radius: 2vh;
+    background-color: #322E33;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+
+  button:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.modal-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  p{
+    margin: 0;
+    font-weight: 600;
+    font-size: 24px;
+  }
+}
+
+.modal .modal-close{
+  background: none;
+  font-size: 28px;
+  padding: 0 8px;
+}
+
+.tag-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.modal .tag{
+  border-radius: 2vh;
+  padding: 0.8vh 0.18vw;
+}
+
+.modal .tag.selected{
+  background-color: white;
+  color: #2B4ED6;
+  font-weight: 600;
+}
+
+.modal-error{
+  margin: 0;
+  color: red;
+}
+
+.modal-actions{
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.posts-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.post-card{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: white;
+  font-family: Montserrat;
+}
+
+.thumbnail{
+  aspect-ratio: 16 / 9;
+  background-color: #8a8a8a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-icon{
+  width: 15%;
+  height: 15%;
+  background: none;
+  color: white;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+}
+
+.post-title{
+  margin: 0;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.post-date{
+  margin: 0;
+  font-weight: 400;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.no-posts,
+.error-message,
+.success-message{
+  color: white;
+  font-family: Montserrat;
+  margin: 0 20px;
+}

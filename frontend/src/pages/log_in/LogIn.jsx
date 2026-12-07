@@ -69,9 +69,9 @@ export default function LogInPage(){
                     Log In
                 </button>
             </div>
-            <div className="forgot-wrapper">
+            {/* <div className="forgot-wrapper">
                 <Link to ="/forgot-password">Forgot password</Link>
-            </div>
+            </div> */}
             <div className="no-account-wrapper">
                 <a>No account? Press here to </a>
                 <Link to="/signup">sign up</Link>

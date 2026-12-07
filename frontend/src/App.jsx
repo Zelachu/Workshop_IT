@@ -11,8 +11,8 @@ import './App.css'
 import HomePage from './pages/home/Home'
 import SignUpPage from './pages/sign_up/SignUp'
 import LogInPage from './pages/log_in/LogIn'
-import ForgotPasswordPage from './pages/forgot_password/ForgotPassword'
 import SearchPage from './pages/search/SearchPage'
+import ProfilePage from  './pages/profile/Profile'
 import ProtectedRoute from "./context/ProtectedRoute"
 
 function App() {
@@ -28,6 +28,7 @@ function App() {
           <Route path="/signup" element={<SignUpPage />} />
           <Route path="/login" element={<LogInPage />} />
           <Route path="/search" element={<ProtectedRoute><SearchPage /></ProtectedRoute>}/>
+          <Route path="/profile" element={<ProtectedRoute><ProfilePage /></ProtectedRoute>}></Route>
         </Routes>
       </main>
         <Footer />
