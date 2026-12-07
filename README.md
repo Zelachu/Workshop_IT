@@ -2,11 +2,11 @@ Repo pentru workshop IT
 
 Hello! Acesta este proiectul meu pentru proba IT. Unfortunately un pic incomplet, probabil am lucrat vreo 3-4 seri la el dar aia e ☹️
 
-Pentru a porni:
-.../frontend$ npm run dev
-.../backend$ npm run ServerScript
+Pentru a porni:<br/>
+.../frontend$ npm run dev<br/>
+.../backend$ npm run ServerScript<br/>
 
-(Este nevoie de fisierele .env pentru a se conecta la MongoDB)
+(Este nevoie de fisierele .env pentru a se conecta la MongoDB)<br/>
 
 Task-uri indeplinite: <br/>
     -Homepage <br/>
